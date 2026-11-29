@@ -31,6 +31,9 @@ Suno Studio is a **label-based creative operation** with:
 │   ├── solo-artists/
 │   ├── bands/
 │   └── producer-projects/
+├── artists/                   # Approved flagship artist identities (Fortitudo, After Ash)
+│   ├── fortitudo/
+│   └── after-ash/
 ├── catalog/                   # Albums, repertoire, metadata
 ├── operations/                # Roadmap, release calendar, workflow
 ├── research/                  # Naming, platform, distribution, and AI-artist research
@@ -95,7 +98,37 @@ Suno Studio is a **label-based creative operation** with:
 
 ---
 
-## Artist Roster
+## Current Artist Roster
+
+Two flagship artist identities are approved ([DEC-3-03](docs/decision-log.md)). Full definitions live in [artists/](artists/README.md). Name clearance (collision, trademark, domain, platform) has not been performed for either.
+
+### Fortitudo
+
+**Punk / Hardcore / Post-Punk** · Emotional driver: Conviction · Tagline: "Hold the Line"
+
+Themes: Courage, duty, discipline, truth, brotherhood, perseverance, responsibility, holding the line.
+
+Source Material: 1 & 2 Timothy, James, Proverbs, the Cardinal Virtues, classical Christian virtue ethics.
+
+[Artist Bible](artists/fortitudo/artist-bible.md)
+
+### After Ash
+
+**Grunge / Alternative Rock** · Emotional driver: Endurance · Tagline: "Music for people who are still standing."
+
+Themes: Suffering, loss, isolation, perseverance, survival, faith under pressure, redemption, remaining.
+
+Source Material: Job, Psalms, Ecclesiastes, Lamentations.
+
+Core Theme: **Still Here** (a theme and tagline, not the artist name). After Ash is not about the fire; it is about what remains after the fire.
+
+[Artist Bible](artists/after-ash/artist-bible.md)
+
+---
+
+## Original Studio Roster
+
+The original roster below remains in [artist-roster/](artist-roster/) and is unchanged by the flagship decision.
 
 ### Individual Artists (12)
 

@@ -6,6 +6,12 @@ All notable changes to Suno Studio repository are documented in this file.
 
 ## [Unreleased] – 2026-11-20
 
+### Flagship Artist Identities (2026-11-29)
+
+- Added `artists/` with authoritative identity records (README, artist bible, influences, lyrical rules) for Fortitudo (punk / hardcore / post-punk) and After Ash (grunge / alternative rock); "Still Here" is recorded as a theme and tagline, not a name.
+- Recorded DEC-3-03, added a Current Artist Roster section to the root README, and cross-linked the Virtues and Psalms source collections and the naming research index.
+- Additive only: `artist-roster/`, `catalog/metadata/`, and prior research were not changed; no earlier name candidates for these identities existed in the repository, so none were moved. No release, account, voice assignment, or name clearance was created.
+
 ### Strategic Direction, Voice Consent, and Naming Evidence (2026-11-25)
 
 - Expanded the canonical adaptive-media strategy with the approved dynamic event-driven media end state, source-to-lyrics model, sports examples, audience and distribution portability, latency and quality measures, and rights/safety controls.

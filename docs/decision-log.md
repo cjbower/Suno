@@ -279,6 +279,34 @@ The following decisions were established in Manifesto V2 and serve as foundation
 
 **Related Decisions:** DEC-3-01; DEC-2B4-01.
 
+### Phase 3.0 – Flagship Artist Identities
+
+**ID:** DEC-3-03
+
+**Title:** Approve Fortitudo and After Ash as the studio's flagship artist identities
+
+**Date:** 2026-11-29
+
+**Category:** Creative | Personnel
+
+**Status:** Active
+
+**Decision:** Fortitudo is approved as the authoritative punk / hardcore / post-punk artist identity (emotional driver: conviction; tagline "Hold the Line"; sources: 1 & 2 Timothy, James, Proverbs, Cardinal Virtues, classical Christian virtue ethics). After Ash is approved as the authoritative grunge / alternative rock artist identity (emotional driver: endurance; core theme "Still Here"; tagline "Music for people who are still standing."; sources: Job, Psalms, Ecclesiastes, Lamentations). "Still Here" is a theme and tagline, not an artist name.
+
+**Rationale:** Applies the Identity Framework principle (Source Material → Emotional Objective → Artist Assignment → Genre Selection) to two distinct emotional objectives, conviction and endurance, each with its own source corpus and genre home.
+
+**Source:** Founder-approved direction supplied in the 2026-11-29 repository update request; recorded in [artists/](../artists/README.md).
+
+**Authority:** Founder direction
+
+**Confidence:** High that this is approved direction; name clearance has not been performed.
+
+**Impact:** Adds [artists/fortitudo/](../artists/fortitudo/README.md) and [artists/after-ash/](../artists/after-ash/README.md) and updates the root README. It does not change `artist-roster/`, `catalog/metadata/`, voice assignments, releases, accounts, or distribution. Earlier brainstorming is preserved; the repository held no earlier name candidates for these two identities, so none were relocated.
+
+**Conditions:** Collision, trademark, domain, and platform review remain outstanding. Registry entries in `catalog/metadata/` require a separate step. Musical influences are stylistic references only and carry no voice, likeness, or composition rights.
+
+**Related Decisions:** DEC-3-02; DEC-2B6-02.
+
 ---
 
 ## Cross-References

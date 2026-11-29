@@ -55,3 +55,7 @@ All research materials should:
 - [Name Research Validation Report](reports/name-research-validation-report.md) – Completeness assessment
 - [Current Artist Review](industry-collision-analysis/current-artist-review.md) – Existing artist name analysis
 - [Current Band Review](industry-collision-analysis/current-band-review.md) – Existing band name analysis
+
+**Approved Names Outside This Corpus**
+
+Fortitudo and After Ash were approved on 2026-11-29 (DEC-3-03; see [artists/](../../artists/README.md)). They have not been run through the collision analysis in this folder; that review remains outstanding.

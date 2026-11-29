@@ -351,6 +351,8 @@ Foundry
 
 All names remain provisional until collision, brand, trademark, domain, platform, and cultural reviews are complete.  Exact-name and near-match searches should include Spotify, Apple Music, YouTube Music, Amazon Music, SoundCloud, Bandcamp, Discogs, performing-rights databases, social handles, domain availability, and relevant trademark records.  Absence from one platform is not sufficient evidence of availability.
 
+On 2026-11-29 two flagship artist identities were approved and recorded separately in `artists/` (DEC-3-03): **Fortitudo** (punk / hardcore / post-punk) and **After Ash** (grunge / alternative rock; core theme "Still Here"). The original roster above was not changed. Name clearance for both new names remains outstanding.
+
 ## Voice and Identity Problem Statement
 
 The largest unresolved technical problem is reliable identity persistence.

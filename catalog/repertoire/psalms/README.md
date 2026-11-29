@@ -18,6 +18,12 @@
 
 ---
 
+## Related Artist Identity
+
+[After Ash](../../../artists/after-ash/README.md) (grunge / alternative rock) draws on Psalms, Job, Ecclesiastes, and Lamentations. Psalms remain a studio-wide source collection and are not limited to this artist.
+
+---
+
 ## Cross-References
 
 - Parent repertoire: `../README.md`
