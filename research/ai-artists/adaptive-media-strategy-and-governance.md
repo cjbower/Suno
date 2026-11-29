@@ -11,6 +11,8 @@ Shared source records, provenance, rights review, artist identity, catalog relat
 
 This direction extends the approved durable music-production and release platform in [DEC-2B5-01](../../docs/decision-log.md) and the existing mission in the [Manifesto](../../foundations/AI_Music_Project_Manifesto_and_Notes_v2.md). It does not replace the source-first creative sequence or the separate editorial purposes of the Psalms and Historical initiatives.
 
+The [Spotify 2025 Genre and Artist Planning Reference](spotify-2025-genre-and-artist-planning-reference.md) supplies dated market context for ideation. It does not set the taxonomy, choose genres automatically, or authorize imitation or production; strategic genre choices remain human decisions.
+
 ## Source Mission, Sustainability, and Studio Role
 
 Psalms, Scripture, historical works, public-domain poetry, and other enduring cultural material remain central source domains. The work should steward sources and preserve provenance rather than treat formats or delivery channels as the mission.

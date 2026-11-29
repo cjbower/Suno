@@ -6,6 +6,7 @@
 
 - [AI Artist Strategy and Governance](ai-artist-strategy-and-governance.md) — the strategy and governance research reference for human-led fictional recording projects.
 - [Adaptive Media Strategy and Governance](adaptive-media-strategy-and-governance.md) — approved source-centered strategic direction, with proposed formats and capabilities kept explicitly unactivated.
+- [Spotify 2025 Genre and Artist Planning Reference](spotify-2025-genre-and-artist-planning-reference.md) — dated, source-classified market context for human ideation; not a taxonomy or roster change.
 
 **Authority Level:** Research synthesis and strategy reference<br>
 **Source Type:** Mixed external research, project interpretation, recommendations, and open questions<br>
