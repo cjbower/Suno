@@ -6,6 +6,18 @@ All notable changes to Suno Studio repository are documented in this file.
 
 ## [Unreleased] – 2026-11-20
 
+### Reviewed Demo Collections Assessment (2026-11-30)
+
+- Added `operations/demo-intake/reviewed-demo-collections-assessment-2026-11-30.md`, preserving the founder's review of the Mass Order, 34th OT, and 1776~2026 collections, reconciling eight songs to inventory records (metadata-correspondence candidates only; no preferred clip selected), and adding a cross-collection provisional artist-role map that includes the 33rd OT set.
+- Added a pointer in `operations/demo-intake/README.md`. The 33rd OT assessment is unchanged.
+- Documentation only: no Suno records, YAML registries or schemas, artist folders, voice assignments, dispositions, or releases were created or changed. Unnamed roles stay unnamed; "Claire Reyes" remains provisional; the Suno copyright block is recorded as a platform event with no copyright conclusion; no translation workflow is approved.
+
+### 33rd OT Demo-Set Assessment (2026-11-30)
+
+- Added `operations/demo-intake/33rd-ot-demo-set-assessment-2026-11-30.md`, preserving the founder's review of seven 33rd OT compositions and linking each to verified Suno inventory records, with explicit evidence labels (INVENTORY_VERIFIED, FOUNDER_REPORTED, PROVISIONAL_INTERPRETATION, UNKNOWN).
+- Added a pointer in `operations/demo-intake/README.md`.
+- Documentation only: no Suno records, catalog or registry files, artist identities, voice assignments, dispositions, or releases were created or changed. All roles are provisional; "Claire Reyes" is a working name, not approved.
+
 ### Flagship Artist Identities (2026-11-29)
 
 - Added `artists/` with authoritative identity records (README, artist bible, influences, lyrical rules) for Fortitudo (punk / hardcore / post-punk) and After Ash (grunge / alternative rock); "Still Here" is recorded as a theme and tagline, not a name.

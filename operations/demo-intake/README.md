@@ -32,3 +32,8 @@ A demo does not become production work because someone likes it. A formal Develo
 ## Current Limits
 
 Only `internal_founder_demo` is active. One intake-incomplete demo record exists; its classification and seed designation remain `UNKNOWN` pending founder review. Additional founder demos are pending submission. No external submissions are accepted, and no demo is automatically assigned to an artist, band, or producer project. See the [intake standard](intake-standard.md), [triage workflow](triage-workflow.md), and [development handoff](development-handoff.md).
+
+## Demo-Set Assessments
+
+- [33rd OT Demo-Set Assessment (2026-11-30)](33rd-ot-demo-set-assessment-2026-11-30.md): preserves the founder's review of seven founder-reported 33rd OT compositions and links each to verified inventory records. Provisional roles only; no assignment, disposition, or registry entry is created.
+- [Reviewed Demo Collections Assessment: Mass Order, 34th OT, 1776~2026 (2026-11-30)](reviewed-demo-collections-assessment-2026-11-30.md): preserves the founder's review of eight songs in three further collections, reconciles them to inventory records, and carries a cross-collection provisional artist-role map. No assignment, disposition, or registry entry is created.
