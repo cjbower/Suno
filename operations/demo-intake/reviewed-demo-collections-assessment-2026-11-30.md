@@ -1,6 +1,6 @@
 # Reviewed Demo Collections Assessment (Mass Order, 34th OT, 1776~2026)
 
-**Status:** Documentation record. Provisional. Not an approval, assignment, disposition, registry entry, or catalog record.
+**Status:** Documentation record. Provisional. Records one founder-approved preferred source clip (The Nicene Creed; see the Mass Order section). Otherwise not an approval, assignment, disposition, registry entry, or catalog record.
 **Recorded:** 2026-11-30
 **Owner:** Demo Intake and A&R (see [Demo Intake and A&R](README.md))
 **Founder review:** Completed, per the founder. Reviewer identity, review date, written grades, and audio-audition details are not recorded here and remain UNKNOWN in this repository.
@@ -70,7 +70,21 @@ Exact-title records: 10 (lines 6164, 6165, 6195–6202). Retitled "The Nicene Cr
 | 6193 | `55959db4-5ebc-4c0d-9583-022f51876c57` | The Nicene Creed (Remastered) | Faith | 2026-11-16T07:20:20.890Z | v6 | 208.48 | 3:28 |
 | 6194 | `e9478eb8-203c-4024-a684-7ae97a77d7cd` | The Nicene Creed (Remastered) | Faith | 2026-11-16T07:20:20.890Z | v6 | 208.48 | 3:28 |
 
-**Metadata-correspondence candidate (PROVISIONAL_INTERPRETATION):** line 6197 (`d275e23b-5056-46ec-a8a7-1a63ca0e1d2a`) is the only Nicene Creed record that is both `v6-wild` and 2:57. Match confidence: medium-high. Other `v6-wild` records display as 2:27, 2:22, 2:19, 3:43 and 2:22; other records at 2:57 are `v6`. Its pair partner (line 6198, same timestamp) displays as 2:27 and is not the screenshot's song. The identification is not verified, and the preferred clip remains UNKNOWN.
+**Metadata-correspondence candidate (PROVISIONAL_INTERPRETATION):** line 6197 (`d275e23b-5056-46ec-a8a7-1a63ca0e1d2a`) is the only Nicene Creed record that is both `v6-wild` and 2:57. Match confidence: medium-high. Other `v6-wild` records display as 2:27, 2:22, 2:19, 3:43 and 2:22; other records at 2:57 are `v6`. Its pair partner (line 6198, same timestamp) displays as 2:27 and is not the screenshot's song. The identification is not verified. The preferred source clip was later recorded as founder-approved; see the next subsection. This candidate note is kept as the reconciliation trail.
+
+#### Founder-approved preferred source clip
+
+- Preferred source status: **Approved**
+- Preferred Suno song ID: `d275e23b-5056-46ec-a8a7-1a63ca0e1d2a`
+- Founder approval: explicit (FOUNDER_REPORTED)
+- Founder approval date: 2026-12-01 (repository-work date from the system clock)
+- Inventory identity (INVENTORY_VERIFIED): CSV line 6197; exact title "The Nicene Creed"; model v6-wild; duration 177.88 seconds; created 2026-11-16T06:58:05.242Z; workspace Faith; song URL https://suno.com/song/d275e23b-5056-46ec-a8a7-1a63ca0e1d2a
+- Local audio: NOT_FOUND. No local audio file for this song exists in the repository.
+- Download status: Not performed.
+- Artwork status: Not approved. No artwork is selected or approved for this song.
+- Upload authorization: Not granted. This approval does not authorize upload, release, distribution, publication, rendering, or any Suno change.
+- Scope: this decision selects a source clip only. It does not change the artist mapping (Fortitudo remains a strong candidate pending reconciliation), does not resolve technical parent/variation or remaster relationships, and does not select a preferred clip for any other song.
+- The other eleven candidate records in the table above are preserved unchanged, including the two "(Remastered)" records (lines 6193 and 6194). None is merged or superseded.
 
 #### Inventory style field (INVENTORY_VERIFIED text; relationship to original prompt UNKNOWN)
 
@@ -101,7 +115,7 @@ The founder's description resembles the Inventory style field text at line 6197.
 
 #### Unknown for this song (UNKNOWN)
 
-Preferred clip; original and exclusion prompts; lyrics; parent/variation relationships among the records; direct audio and image references; Mass Order playlist membership of any specific record; full model version; whether the "(Remastered)" records are derived from the exact-title records.
+Original and exclusion prompts; lyrics; parent/variation relationships among the records; direct audio and image references; Mass Order playlist membership of any specific record; full model version; whether the "(Remastered)" records are derived from the exact-title records.
 
 ## 34th OT
 
@@ -355,7 +369,7 @@ The founder review gate in the [evaluation standard](evaluation-standard.md) sti
 
 ## Unknowns preserved across all collections
 
-- Preferred clip for every song
+- Preferred clip for every song except The Nicene Creed (founder-approved source clip recorded in the Mass Order section)
 - Exact original prompts and exclusion prompts
 - Lyrics
 - Technical parent/variation relationships

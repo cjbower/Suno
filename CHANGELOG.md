@@ -6,6 +6,11 @@ All notable changes to Suno Studio repository are documented in this file.
 
 ## [Unreleased] – 2026-11-20
 
+### Preferred Source Clip: The Nicene Creed (2026-12-01)
+
+- Recorded the founder-approved preferred source clip for The Nicene Creed in `operations/demo-intake/reviewed-demo-collections-assessment-2026-11-30.md`: Suno song ID `d275e23b-5056-46ec-a8a7-1a63ca0e1d2a` (inventory line 6197).
+- Documentation only. Local audio is NOT_FOUND, no download was performed, artwork is not approved, and upload authorization is not granted. No other song's preferred clip, registry, artist mapping, Suno record, or media was changed.
+
 ### Reviewed Demo Collections Assessment (2026-11-30)
 
 - Added `operations/demo-intake/reviewed-demo-collections-assessment-2026-11-30.md`, preserving the founder's review of the Mass Order, 34th OT, and 1776~2026 collections, reconciling eight songs to inventory records (metadata-correspondence candidates only; no preferred clip selected), and adding a cross-collection provisional artist-role map that includes the 33rd OT set.
